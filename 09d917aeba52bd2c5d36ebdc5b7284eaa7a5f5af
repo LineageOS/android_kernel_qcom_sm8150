@@ -33,6 +33,24 @@
       "message": "@slate.jordan1@gmail.com can you leave a CR and V review on these changes?",
       "revId": "09d917aeba52bd2c5d36ebdc5b7284eaa7a5f5af",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e29edf04_c3481649",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-07T05:34:55Z",
+      "side": 1,
+      "message": "Oops, we both said virtually the same thing",
+      "parentUuid": "0aa218ef_7a7c63c3",
+      "revId": "09d917aeba52bd2c5d36ebdc5b7284eaa7a5f5af",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
