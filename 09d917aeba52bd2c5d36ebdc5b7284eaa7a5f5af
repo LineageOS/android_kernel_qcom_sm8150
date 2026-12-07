@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9a66330_64f6301b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-07T05:33:33Z",
+      "side": 1,
+      "message": "@slate.jordan1@gmail.com this chain needs CR/V to indicate it is ready and works respectively.",
+      "revId": "09d917aeba52bd2c5d36ebdc5b7284eaa7a5f5af",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
