@@ -51,6 +51,23 @@
       "parentUuid": "0aa218ef_7a7c63c3",
       "revId": "09d917aeba52bd2c5d36ebdc5b7284eaa7a5f5af",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c76e7ef4_5d499a05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-08T17:40:51Z",
+      "side": 1,
+      "message": "@slate.jordan1@gmail.com still waiting on Verified+1 vote from you",
+      "revId": "09d917aeba52bd2c5d36ebdc5b7284eaa7a5f5af",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
