@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8f65575_33e29267",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-10T20:37:07Z",
+      "side": 1,
+      "message": "@armdebug@protonmail.com needs CR/V from you",
+      "revId": "4a6b6ab5a1e403c66326d8591d9f8f357c8a1eb7",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
